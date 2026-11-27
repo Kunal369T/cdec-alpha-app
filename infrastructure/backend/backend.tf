@@ -6,9 +6,9 @@
 
 terraform {
   backend "s3" {
-    bucket = "cdec-alpha-terraform-state-pb3738"
+    bucket = "cdec-alpha-terraform-state-pb3738-kunal"
     key    = "backend/terraform.tfstate"
-    region = "us-east-1"
+    region = "ap-south-1"
     #profile = "terraform-sessions"
 
   }
